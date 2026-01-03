@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Добавляем игнорирование для unknown at rules в VSCode */
+/* stylelint-disable at-rule-no-unknown */
+
+/* Кастомные стили для компонентов SkillSwap */
+.btn-primary {
+  @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded;
+}
+
+.btn-secondary {
+  @apply bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded;
+}
+
+.form-input {
+  @apply shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden;
+}
+
+.badge {
+  @apply inline-block px-2 py-1 text-xs font-semibold rounded-full;
+}
+
+.status-pending {
+  @apply bg-yellow-200 text-yellow-800;
+}
+
+.status-accepted {
+  @apply bg-green-200 text-green-800;
+}
+
+.status-rejected {
+  @apply bg-red-200 text-red-800;
+}
+
+.status-completed {
+  @apply bg-blue-200 text-blue-800;
+}
